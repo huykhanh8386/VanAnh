@@ -1,0 +1,65 @@
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration><Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E7C9C8E4-6C52-4690-8A53-B0C7902972AA}</ProjectGuid><OutputType>WinExe</OutputType><RootNamespace>VanAnh</RootNamespace><AssemblyName>VanAnh</AssemblyName><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion><AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects><GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType><RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' "><OutputPath>bin\Debug\</OutputPath><DebugSymbols>true</DebugSymbols><DebugType>full</DebugType><Optimize>false</Optimize></PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' "><OutputPath>bin\Release\</OutputPath><Optimize>true</Optimize></PropertyGroup>
+  <ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Data.DataSetExtensions"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="System.Configuration"/><Reference Include="System.Xml"/><Reference Include="System.Security"/><PackageReference Include="Npgsql" Version="8.0.9"/></ItemGroup>
+  <ItemGroup>
+    <Compile Include="BUS\BookingBUS.cs"/>
+    <Compile Include="BUS\Passwords.cs"/>
+    <Compile Include="DAL\BookingDAL.cs"/>
+    <Compile Include="DAL\Db.cs"/>
+    <Compile Include="DTO\RouteDTO.cs"/>
+    <Compile Include="DTO\Session.cs"/>
+    <Compile Include="DTO\StaffDTO.cs"/>
+    <Compile Include="DTO\TicketDTO.cs"/>
+    <Compile Include="DTO\TripDTO.cs"/>
+    <Compile Include="DTO\VehicleDTO.cs"/>
+    <Compile Include="DAL\CatalogDAL.cs"/>
+    <Compile Include="BUS\CatalogBUS.cs"/>
+    <Compile Include="GUI\Ui.cs" />
+    <Compile Include="GUI\MainForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\MainForm.Designer.cs"><DependentUpon>MainForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\MainForm.resx"><DependentUpon>MainForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\LoginForm.resx"><DependentUpon>LoginForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\PasswordForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\PasswordForm.Designer.cs"><DependentUpon>PasswordForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\PasswordForm.resx"><DependentUpon>PasswordForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\BookingForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\BookingForm.Designer.cs"><DependentUpon>BookingForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\BookingForm.resx"><DependentUpon>BookingForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\SeatForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\SeatForm.Designer.cs"><DependentUpon>SeatForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\SeatForm.resx"><DependentUpon>SeatForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\VehicleForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\VehicleForm.Designer.cs"><DependentUpon>VehicleForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\VehicleForm.resx"><DependentUpon>VehicleForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\RouteForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\RouteForm.Designer.cs"><DependentUpon>RouteForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\RouteForm.resx"><DependentUpon>RouteForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\StaffForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\StaffForm.Designer.cs"><DependentUpon>StaffForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\StaffForm.resx"><DependentUpon>StaffForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\TripForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\TripForm.Designer.cs"><DependentUpon>TripForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\TripForm.resx"><DependentUpon>TripForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\TicketForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\TicketForm.Designer.cs"><DependentUpon>TicketForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\TicketForm.resx"><DependentUpon>TicketForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\OperationForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\OperationForm.Designer.cs"><DependentUpon>OperationForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\OperationForm.resx"><DependentUpon>OperationForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="GUI\RevenueForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="GUI\RevenueForm.Designer.cs"><DependentUpon>RevenueForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Include="GUI\RevenueForm.resx"><DependentUpon>RevenueForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Include="Program.cs"/>
+    <None Include="App.config"/>
+    <Content Include="Assets\home-banner.jpg" Condition="Exists('Assets\home-banner.jpg')"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
